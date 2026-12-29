@@ -3,17 +3,11 @@
 <h1 align="center">Hi, I'm Lasya Srivalli 👋</h1>
 <h3 align="center">Software Engineer | Java & Spring Boot | MERN Stack | Cloud & Data Engineering</h3>
 
-<p align="center">
-  Building practical applications, backend services, and data-driven solutions.
-</p>
+<p align="center">Building practical applications, backend services, and data-driven solutions.</p>
 
 <p align="center">
-  <a href="https://github.com/Klu2300033262">
-    <img src="https://komarev.com/ghpvc/?username=Klu2300033262&style=flat&color=blue" alt="Profile views" />
-  </a>
-  <a href="https://github.com/Klu2300033262?tab=followers">
-    <img src="https://img.shields.io/github/followers/Klu2300033262?style=flat&logo=github" alt="GitHub followers" />
-  </a>
+  <a href="https://github.com/Klu2300033262"><img src="https://komarev.com/ghpvc/?username=Klu2300033262&style=flat&color=blue" alt="Profile views" /></a>
+  <a href="https://github.com/Klu2300033262?tab=followers"><img src="https://img.shields.io/github/followers/Klu2300033262?style=flat&logo=github" alt="GitHub followers" /></a>
 </p>
 
 ---
@@ -22,9 +16,9 @@
 
 - 🎓 B.Tech in **Computer Science and Engineering** at **KL University** (2023–2027).
 - 💻 Interested in **software engineering, backend development, cloud technologies, and data engineering**.
-- ☕ Working with **Java and Spring Boot**, alongside **React and the MERN stack**.
+- ☕ Building with **Java, Spring Boot, React, and the MERN stack**.
 - 🧩 Exploring **microservices architecture**, API design, and scalable application development.
-- ☁️ Completed **AWS Cloud Practitioner** learning and cloud engineering training.
+- ☁️ Completed AWS Cloud Practitioner learning and cloud engineering training.
 - 🏆 Part of the team awarded **1st Prize and ₹30,000** in the Student Innovative Project Challenge 2026 at Juniper CoE.
 
 ## 🛠️ Technology Stack
@@ -40,7 +34,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat)
 
 **Frontend & Full Stack**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -58,16 +52,20 @@
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Tech |
+These are selected projects I've worked on, developed, or contributed to. Visit each repository for its implementation and current status.
+
+| Project | Overview | Tech Stack |
 |---|---|---|
 | [Dynamic Asset Governance](https://github.com/Klu2300033262/dynamic-asset-governance) | Asset registration and dataset-triggered pipeline governance, with workflow orchestration and operational visibility. | Python, FastAPI, Airflow, PostgreSQL |
 | [AI-Powered Smart Campus Network Security](https://github.com/Klu2300033262/Juniper-Project) | Campus network security and access-management platform. **1st Prize – Student Innovative Project Challenge 2026.** | React, FastAPI, SQL |
-| [SpendWise Finance](https://github.com/Klu2300033262/Finance) | Personal finance application for tracking transactions, budgets, recurring payments, and spending insights. | MERN, TypeScript |
-| [CoupleLife OS](https://github.com/Klu2300033262/CoupleLife) | Shared-life application with tools for planning, expenses, memories, and collaboration. | React, Node.js, MongoDB |
+| [IndusMind AI](https://github.com/Klu2300033262/ET) | Multi-agent AI assistant combining retrieval, knowledge graphs, and explainable answers for industrial documentation. | React, FastAPI, LangGraph, ChromaDB, Neo4j |
+| [Retail Store Intelligence](https://github.com/Klu2300033262/retail-store-intelligence) | Video analytics pipeline that turns store activity into structured events, metrics, funnels, and anomaly insights. | Python, FastAPI, Streamlit, Docker |
+| [EduBridge AI](https://github.com/Klu2300033262/EduBridge-AI) | AI-assisted learning platform with question answering, learning support, and multilingual/voice-oriented features. | Python, Streamlit, AI APIs |
+| [Twiggy AI](https://github.com/Klu2300033262/Twiggy-AI) | AI application combining a backend API, database layer, and agent-oriented frontend workflows. | Python, FastAPI, PostgreSQL, React, LangGraph |
+| [SpendWise Finance](https://github.com/Klu2300033262/Finance) | Full-stack personal finance app for transactions, budgets, recurring payments, and spending analytics. | MERN, TypeScript |
+| [CoupleLife OS](https://github.com/Klu2300033262/CoupleLife) | Shared-life application with tools for planning, expenses, memories, and collaboration. | React, Node.js, MongoDB, Firebase |
 | [Patient Readmission Prediction](https://github.com/Klu2300033262/Readmission) | Machine-learning application for estimating hospital readmission risk. | Python, Flask, React |
-| [VoiceMate](https://github.com/Klu2300033262/voice-mate) | A developing fitness companion with workout tracking and progress views. | React, FastAPI, SQLite |
-| [Car Rental Application](https://github.com/Klu2300033262/car-rental) | Car-rental application with a React frontend and Spring Boot backend. | React, Java, Spring Boot, MySQL |
-| [Broadband Networks](https://github.com/Klu2300033262/BBN) | Web platform for managing broadband-network content and administrative workflows. | React, Node.js, Express, MySQL |
+| [VoiceMate](https://github.com/Klu2300033262/voice-mate) | Fitness companion with workout sessions, set/rep tracking, rest timer, and progress views; additional voice features are in development. | React, FastAPI, SQLite |
 
 ## 🏅 Certifications & Learning
 
@@ -80,8 +78,8 @@
 
 ## 📌 Currently Exploring
 
-- Building backend applications with **Java and Spring Boot**
-- Full-stack development with the **MERN stack**
+- Backend development with **Java and Spring Boot**
+- Full-stack application development with the **MERN stack**
 - **Microservices** concepts, service communication, and API design
 - Cloud-native development and data engineering workflows
 
@@ -89,11 +87,7 @@
 
 I'm interested in software engineering opportunities, internships, and collaborative projects.
 
-<p>
-  <a href="https://github.com/Klu2300033262">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+<p><a href="https://github.com/Klu2300033262"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a></p>
 
 ---
 
