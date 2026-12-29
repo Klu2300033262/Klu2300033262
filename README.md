@@ -52,7 +52,7 @@
 
 ## 🚀 Featured Projects
 
-A focused selection of projects from my repositories.
+A selection of applications and engineering projects I've worked on.
 
 | Project | Overview | Tech Stack |
 |---|---|---|
@@ -62,6 +62,9 @@ A focused selection of projects from my repositories.
 | [EduBridge AI](https://github.com/Klu2300033262/EduBridge-AI) | Learning-support application with PDF-based explanations, quizzes, source references, and tutor chat integration. | React, Vite, FastAPI |
 | [Twiggy AI](https://github.com/Klu2300033262/Twiggy-AI) | AI application combining backend services, an MCP integration, and a web interface. | Python, FastAPI, PostgreSQL, React, TypeScript |
 | [Dynamic Asset Registration & Pipeline Governance](https://github.com/Klu2300033262/dynamic-asset-governance) | Platform for asset registration, dataset-triggered pipeline governance, workflow orchestration, and operational visibility. | Python, FastAPI, Airflow, PostgreSQL |
+| [Retail Store Intelligence](https://github.com/Klu2300033262/retail-store-intelligence) | Video analytics pipeline that extracts structured store-behaviour events and presents operational metrics, funnels, and anomaly insights. | Python, FastAPI, Streamlit, Docker |
+| [VoiceMate](https://github.com/Klu2300033262/voice-mate) | Workout tracking application with exercise library, session logging, set/rep tracking, rest timer, and progress statistics. | React, TypeScript/JavaScript, FastAPI, SQLite, Docker |
+| [Sachi Armabh](https://github.com/Klu2300033262/Sachi-Armabh) | Health-focused educational project designed to provide general information and awareness resources. | See repository for implementation details |
 
 ## 🏅 Certifications & Learning
 
