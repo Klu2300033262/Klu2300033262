@@ -52,20 +52,14 @@
 
 ## 🚀 Featured Projects
 
-These are selected projects I've worked on, developed, or contributed to. Visit each repository for its implementation and current status.
+A focused selection of projects I started and have been developing.
 
 | Project | Overview | Tech Stack |
 |---|---|---|
-| [Dynamic Asset Governance](https://github.com/Klu2300033262/dynamic-asset-governance) | Asset registration and dataset-triggered pipeline governance, with workflow orchestration and operational visibility. | Python, FastAPI, Airflow, PostgreSQL |
-| [AI-Powered Smart Campus Network Security](https://github.com/Klu2300033262/Juniper-Project) | Campus network security and access-management platform. **1st Prize – Student Innovative Project Challenge 2026.** | React, FastAPI, SQL |
-| [IndusMind AI](https://github.com/Klu2300033262/ET) | Multi-agent AI assistant combining retrieval, knowledge graphs, and explainable answers for industrial documentation. | React, FastAPI, LangGraph, ChromaDB, Neo4j |
-| [Retail Store Intelligence](https://github.com/Klu2300033262/retail-store-intelligence) | Video analytics pipeline that turns store activity into structured events, metrics, funnels, and anomaly insights. | Python, FastAPI, Streamlit, Docker |
-| [EduBridge AI](https://github.com/Klu2300033262/EduBridge-AI) | AI-assisted learning platform with question answering, learning support, and multilingual/voice-oriented features. | Python, Streamlit, AI APIs |
-| [Twiggy AI](https://github.com/Klu2300033262/Twiggy-AI) | AI application combining a backend API, database layer, and agent-oriented frontend workflows. | Python, FastAPI, PostgreSQL, React, LangGraph |
-| [SpendWise Finance](https://github.com/Klu2300033262/Finance) | Full-stack personal finance app for transactions, budgets, recurring payments, and spending analytics. | MERN, TypeScript |
-| [CoupleLife OS](https://github.com/Klu2300033262/CoupleLife) | Shared-life application with tools for planning, expenses, memories, and collaboration. | React, Node.js, MongoDB, Firebase |
-| [Patient Readmission Prediction](https://github.com/Klu2300033262/Readmission) | Machine-learning application for estimating hospital readmission risk. | Python, Flask, React |
-| [VoiceMate](https://github.com/Klu2300033262/voice-mate) | Fitness companion with workout sessions, set/rep tracking, rest timer, and progress views; additional voice features are in development. | React, FastAPI, SQLite |
+| [Dynamic Asset Registration & Pipeline Governance](https://github.com/Klu2300033262/dynamic-asset-governance) | Platform for asset registration, dataset-triggered pipeline governance, workflow orchestration, and operational visibility. | Python, FastAPI, Airflow, PostgreSQL |
+| [SpendWise – Finance Management](https://github.com/Klu2300033262/Finance) | Full-stack personal finance application for tracking transactions, budgets, recurring payments, and spending analytics. | MERN, TypeScript |
+| [CoupleLife OS](https://github.com/Klu2300033262/CoupleLife) | Personal collaboration app with shared planning, expenses, memories, and other everyday-life tools. | React, Node.js, MongoDB, Firebase |
+| [Hospital Readmission Risk Prediction](https://github.com/Klu2300033262/Readmission) | Machine-learning application that estimates hospital readmission risk through a prediction interface. | Python, Flask, React |
 
 ## 🏅 Certifications & Learning
 
