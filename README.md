@@ -52,14 +52,16 @@
 
 ## 🚀 Featured Projects
 
-A focused selection of projects I started and have been developing.
+A focused selection of projects from my repositories.
 
 | Project | Overview | Tech Stack |
 |---|---|---|
+| [Hospital Readmission Risk Prediction](https://github.com/Klu2300033262/Readmission) | ML-powered application for estimating 30-day hospital readmission risk through a prediction interface. | Python, Flask, React |
+| [IndusMind AI](https://github.com/Klu2300033262/ET) | Multi-agent knowledge assistant for industrial documentation, combining retrieval, knowledge graphs, and explainable responses. | Python, FastAPI, LangGraph, Neo4j |
+| [SecureCampus Client](https://github.com/Klu2300033262/securecampus-client) *(Private)* | Frontend repository for the AI-powered smart campus network security project. | JavaScript, React |
+| [EduBridge AI](https://github.com/Klu2300033262/EduBridge-AI) | Learning-support application with PDF-based explanations, quizzes, source references, and tutor chat integration. | React, Vite, FastAPI |
+| [Twiggy AI](https://github.com/Klu2300033262/Twiggy-AI) | AI application combining backend services, an MCP integration, and a web interface. | Python, FastAPI, PostgreSQL, React, TypeScript |
 | [Dynamic Asset Registration & Pipeline Governance](https://github.com/Klu2300033262/dynamic-asset-governance) | Platform for asset registration, dataset-triggered pipeline governance, workflow orchestration, and operational visibility. | Python, FastAPI, Airflow, PostgreSQL |
-| [SpendWise – Finance Management](https://github.com/Klu2300033262/Finance) | Full-stack personal finance application for tracking transactions, budgets, recurring payments, and spending analytics. | MERN, TypeScript |
-| [CoupleLife OS](https://github.com/Klu2300033262/CoupleLife) | Personal collaboration app with shared planning, expenses, memories, and other everyday-life tools. | React, Node.js, MongoDB, Firebase |
-| [Hospital Readmission Risk Prediction](https://github.com/Klu2300033262/Readmission) | Machine-learning application that estimates hospital readmission risk through a prediction interface. | Python, Flask, React |
 
 ## 🏅 Certifications & Learning
 
